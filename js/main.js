@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeaderShrink();
   markActiveNav();
   initStatRotator();
+  initWinsCarousels();
 });
 
 function initNav() {
@@ -108,4 +109,41 @@ function initScrollReveal() {
     });
   }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
   els.forEach(el => obs.observe(el));
+}
+
+function initWinsCarousels() {
+  document.querySelectorAll('[data-wins-carousel]').forEach(carousel => {
+    const track = carousel.querySelector('.wins-track');
+    const slides = track.children.length;
+    if (!slides) return;
+    const dotsWrap = carousel.parentElement.querySelector('.wins-dots');
+    if (dotsWrap) dotsWrap.innerHTML = Array.from({ length: slides }, () => '<span class="wins-dot"></span>').join('');
+    const dots = dotsWrap ? dotsWrap.querySelectorAll('.wins-dot') : [];
+    let i = 0;
+    let timer = null;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function render() {
+      track.style.transform = 'translateX(-' + (i * 100) + '%)';
+      dots.forEach((d, di) => d.classList.toggle('active', di === i));
+    }
+    function go(step) {
+      i = (i + step + slides) % slides;
+      render();
+      restart();
+    }
+    function restart() {
+      if (reduced) return;
+      clearInterval(timer);
+      timer = setInterval(() => { i = (i + 1) % slides; render(); }, 7000);
+    }
+    carousel.querySelector('.wins-prev').addEventListener('click', () => go(-1));
+    carousel.querySelector('.wins-next').addEventListener('click', () => go(1));
+    carousel.addEventListener('mouseenter', () => clearInterval(timer));
+    carousel.addEventListener('mouseleave', restart);
+    carousel.addEventListener('focusin', () => clearInterval(timer));
+    carousel.addEventListener('focusout', restart);
+    render();
+    restart();
+  });
 }

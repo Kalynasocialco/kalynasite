@@ -510,7 +510,7 @@ section {
 /* ---------- Client wins band ---------- */
 .wins-band { background: var(--berry-deep, #57091B); color: var(--cream, #F4EFE6); padding: clamp(3rem, 7vw, 5rem) 0; }
 .wins-band .eyebrow { color: #E9CFD2; text-align: center; margin-left: auto; margin-right: auto; width: fit-content; }
-.wins-band h2 { text-align: center; color: var(--cream, #F4EFE6); margin: 0.6rem auto 2.4rem; max-width: 22ch; }
+.wins-band h2 { text-align: center; color: var(--cream, #F4EFE6); margin: 0 auto 2.4rem; max-width: 30ch; }
 .wins-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
 .win-card { background: rgba(244,239,230,0.07); border: 1px solid rgba(244,239,230,0.18); border-radius: 18px; padding: 1.6rem; }
 .win-card strong { display: block; font-family: var(--font-display, Georgia, serif); font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1.05; color: #fff; }
@@ -521,3 +521,18 @@ section {
 .wins-strip .win-card strong { font-size: clamp(1.5rem, 2.6vw, 2.1rem); }
 @media (max-width: 900px) { .wins-grid { grid-template-columns: repeat(2, 1fr); } .wins-strip { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .wins-grid, .wins-strip { grid-template-columns: 1fr; } }
+
+/* Wins carousel */
+.wins-carousel { display: flex; align-items: center; gap: 1rem; max-width: 860px; margin: 0 auto; }
+.wins-viewport { overflow: hidden; flex: 1; border-radius: 18px; }
+.wins-track { display: flex; transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1); }
+.wins-track .win-card { flex: 0 0 100%; box-sizing: border-box; text-align: center; padding: clamp(2rem, 5vw, 3.2rem) clamp(1.4rem, 5vw, 3rem); }
+.wins-track .win-card strong { font-size: clamp(2.6rem, 6vw, 4.2rem); }
+.wins-track .win-card span { font-size: 1.08rem; max-width: 44ch; margin-left: auto; margin-right: auto; }
+.wins-arrow { flex: 0 0 auto; width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(244,239,230,0.35); background: rgba(244,239,230,0.08); color: var(--cream, #F4EFE6); font-size: 1.25rem; cursor: pointer; transition: background 0.25s ease, transform 0.25s ease; }
+.wins-arrow:hover, .wins-arrow:focus-visible { background: rgba(244,239,230,0.2); transform: scale(1.06); }
+.wins-dots { display: flex; justify-content: center; gap: 0.5rem; margin-top: 1.3rem; }
+.wins-dot { width: 9px; height: 9px; border-radius: 50%; background: rgba(244,239,230,0.3); transition: background 0.3s ease, transform 0.3s ease; }
+.wins-dot.active { background: #E9CFD2; transform: scale(1.25); }
+@media (max-width: 560px) { .wins-arrow { width: 40px; height: 40px; } .wins-carousel { gap: 0.55rem; } }
+@media (prefers-reduced-motion: reduce) { .wins-track { transition: none; } }
