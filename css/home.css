@@ -465,3 +465,24 @@
 /* ---------- Final CTA ---------- */
 
 /* final-cta, center-text, and btn-lg moved to base.css (shared across pages) */
+
+/* Google reviews carousel */
+.google-badge { display: flex; align-items: center; justify-content: center; gap: 0.8rem; margin-top: 1.2rem; }
+.google-badge a { display: inline-flex; transition: transform 0.25s ease; }
+.google-badge a:hover { transform: scale(1.08); }
+.stars.gold { color: #E8A90C; }
+.google-badge .stars { font-size: 1.5rem; letter-spacing: 3px; }
+.reviews-carousel { display: flex; align-items: center; gap: 1rem; max-width: 860px; margin: 2.4rem auto 0; }
+.reviews-viewport { overflow: hidden; flex: 1; border-radius: 22px; }
+.reviews-track { display: flex; transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1); }
+.reviews-track .testimonial-card { flex: 0 0 100%; box-sizing: border-box; margin: 0; text-align: center; align-items: center; padding: clamp(2rem, 5vw, 3rem); }
+.reviews-track .testimonial-card .stars { font-size: 1.35rem; letter-spacing: 4px; }
+.reviews-track .testimonial-card blockquote { font-size: clamp(1.05rem, 2vw, 1.25rem); line-height: 1.65; max-width: 58ch; margin: 1rem auto; }
+.reviews-track .testimonial-card figcaption { align-items: center; margin-top: 0.6rem; }
+.reviews-arrow { flex: 0 0 auto; width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(122,18,40,0.3); background: var(--paper, #fff); color: var(--berry-deep, #57091B); font-size: 1.25rem; cursor: pointer; transition: background 0.25s ease, transform 0.25s ease; }
+.reviews-arrow:hover, .reviews-arrow:focus-visible { background: #E9CFD2; transform: scale(1.06); }
+.reviews-dots { display: flex; justify-content: center; gap: 0.5rem; margin-top: 1.3rem; }
+.reviews-dot { width: 9px; height: 9px; border-radius: 50%; background: rgba(122,18,40,0.25); transition: background 0.3s ease, transform 0.3s ease; }
+.reviews-dot.active { background: var(--berry, #9E1B36); transform: scale(1.25); }
+@media (max-width: 560px) { .reviews-arrow { width: 40px; height: 40px; } .reviews-carousel { gap: 0.55rem; } }
+@media (prefers-reduced-motion: reduce) { .reviews-track { transition: none; } }

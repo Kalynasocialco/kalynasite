@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
   markActiveNav();
   initStatRotator();
   initWinsCarousels();
+  initReviewsCarousel();
 });
 
 function initNav() {
@@ -146,4 +147,36 @@ function initWinsCarousels() {
     render();
     restart();
   });
+}
+
+function initReviewsCarousel() {
+  const carousel = document.querySelector('[data-reviews-carousel]');
+  if (!carousel) return;
+  const track = carousel.querySelector('.reviews-track');
+  const slides = track.children.length;
+  if (!slides) return;
+  const dotsWrap = carousel.parentElement.querySelector('.reviews-dots');
+  if (dotsWrap) dotsWrap.innerHTML = Array.from({ length: slides }, () => '<span class="reviews-dot"></span>').join('');
+  const dots = dotsWrap ? dotsWrap.querySelectorAll('.reviews-dot') : [];
+  let i = 0;
+  let timer = null;
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function render() {
+    track.style.transform = 'translateX(-' + (i * 100) + '%)';
+    dots.forEach((d, di) => d.classList.toggle('active', di === i));
+  }
+  function go(step) { i = (i + step + slides) % slides; render(); restart(); }
+  function restart() {
+    if (reduced) return;
+    clearInterval(timer);
+    timer = setInterval(() => { i = (i + 1) % slides; render(); }, 7000);
+  }
+  carousel.querySelector('.reviews-prev').addEventListener('click', () => go(-1));
+  carousel.querySelector('.reviews-next').addEventListener('click', () => go(1));
+  carousel.addEventListener('mouseenter', () => clearInterval(timer));
+  carousel.addEventListener('mouseleave', restart);
+  carousel.addEventListener('focusin', () => clearInterval(timer));
+  carousel.addEventListener('focusout', restart);
+  render();
+  restart();
 }
