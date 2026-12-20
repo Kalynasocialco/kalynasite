@@ -506,3 +506,18 @@ section {
 .center-text { text-align: center; }
 .final-cta h2 { margin: 1rem 0 4rem; }
 .btn-lg { padding: 1.1rem 2.4rem; font-size: 1.02rem; }
+
+/* ---------- Client wins band ---------- */
+.wins-band { background: var(--berry-deep, #57091B); color: var(--cream, #F4EFE6); padding: clamp(3rem, 7vw, 5rem) 0; }
+.wins-band .eyebrow { color: #E9CFD2; text-align: center; margin-left: auto; margin-right: auto; width: fit-content; }
+.wins-band h2 { text-align: center; color: var(--cream, #F4EFE6); margin: 0.6rem auto 2.4rem; max-width: 22ch; }
+.wins-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.win-card { background: rgba(244,239,230,0.07); border: 1px solid rgba(244,239,230,0.18); border-radius: 18px; padding: 1.6rem; }
+.win-card strong { display: block; font-family: var(--font-display, Georgia, serif); font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1.05; color: #fff; }
+.win-card span { display: block; margin-top: 0.55rem; color: #E9CFD2; line-height: 1.5; }
+.win-card .win-client { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.78rem; color: #C97B86; margin-top: 0.9rem; }
+.wins-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2.2rem; text-align: left; }
+.wins-strip .win-card { padding: 1.2rem; }
+.wins-strip .win-card strong { font-size: clamp(1.5rem, 2.6vw, 2.1rem); }
+@media (max-width: 900px) { .wins-grid { grid-template-columns: repeat(2, 1fr); } .wins-strip { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .wins-grid, .wins-strip { grid-template-columns: 1fr; } }

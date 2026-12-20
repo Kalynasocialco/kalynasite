@@ -56,10 +56,14 @@ function initStatRotator() {
   if (!card) return;
 
   const stats = [
-    { client: 'R.A. Mechanical', platform: 'Facebook', value: '+869%', label: 'engagement growth since May', avatar: 'images/avatars/ra-mechanical.jpg' },
-    { client: 'Sherwood Flooring', platform: 'Facebook', value: '+1,950%', label: 'engagement growth since May', avatar: 'images/avatars/sherwood-flooring.jpg' },
-    { client: 'Terri Rosin', platform: 'Instagram', value: '+309%', label: 'reach growth since April', avatar: 'images/avatars/terri.jpg' },
-    { client: 'MaintenAces', platform: 'Facebook', value: '+344%', label: 'views growth, June vs. May', avatar: 'images/avatars/maintenaces.jpg' },
+    { client: 'Cossack Earthworks', platform: 'Social media', value: '$90,000', label: 'job closed directly off social media', avatar: 'images/clients/cossack-earthworks.png' },
+    { client: 'Sherwood Flooring', platform: 'Social media', value: '$40,000', label: 'job booked in month two of management', avatar: 'images/avatars/sherwood-flooring.jpg' },
+    { client: 'Braden Tidball, CPA', platform: 'Social media', value: '4 clients', label: 'secured directly through social media in 2 months', avatar: 'images/clients/braden-tidball.jpg' },
+    { client: 'Black Sails BJJ', platform: 'Meta ads', value: '9 sign-ups', label: 'from 15 trials in one month of ads', avatar: 'images/ads/black-sails-women-ad.png' },
+    { client: 'Lasting Color', platform: 'Meta ads', value: '281', label: 'enquiries in one month, about 9 a day', avatar: 'images/ads/lasting-color-brow-ad.jpg' },
+    { client: 'ATOM Builders', platform: 'Meta ads', value: '885', label: 'homeowners on the contact page in 13 days', avatar: 'images/ads/atom-sherwood-park-ad.jpg' },
+    { client: 'R.A. Mechanical', platform: 'Featured', value: 'Napoleon', label: 'featured on Napoleon\'s website', avatar: 'images/avatars/ra-mechanical.jpg' },
+    { client: 'Countertop Expressions', platform: 'Instagram', value: '+337%', label: 'views growth in November, 18,946 views', avatar: 'images/clients/countertop-expressions.jpg' },
   ];
 
   const avatarEl = card.querySelector('.hc-avatar img');
@@ -67,6 +71,8 @@ function initStatRotator() {
   const platformEl = card.querySelector('.hc-platform');
   const statEl = card.querySelector('.hc-big-stat');
   const labelEl = card.querySelector('.hc-big-label');
+  const dotsWrap = card.querySelector('.stat-dots');
+  dotsWrap.innerHTML = stats.map(() => '<span class="stat-dot"></span>').join('');
   const dots = card.querySelectorAll('.stat-dot');
 
   let i = 0;
