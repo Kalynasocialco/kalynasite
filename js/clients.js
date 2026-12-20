@@ -66,8 +66,6 @@
       desc: "An HVAC company in Sherwood Park & Edmonton, on board since May. We built their content around real install photos, seasonal maintenance reminders, and behind-the-scenes footage of the team at work.",
       stats: [
         ["Napoleon", "install photo featured on Napoleon\u2019s website"],
-        ["7,321", "Instagram views in November (+37%)"],
-        ["+73%", "accounts engaging in November"],
         ["2,411", "Instagram reach since May"],
         ["+869%", "Facebook engagement since May"],
         ["+432%", "Facebook views since May"]
@@ -81,10 +79,10 @@
     "maintenaces": {
       eyebrow: "Property Maintenance & Trades",
       name: "MaintenAces",
-      package: "Facebook \u00B7 client since May (2 months)",
+      package: "Facebook \u00B7 client since May",
       shot: "images/feeds/maintenaces-feed.png",
       shotAlt: "MaintenAces Facebook grid",
-      desc: "A locally owned lawn care & snow removal business in Leduc. Just two months in, and the account has already turned into a real lead source, not just a place to post photos.",
+      desc: "A locally owned lawn care & snow removal business in Leduc. From the first two months, the account turned into a real lead source, not just a place to post photos.",
       stats: [
         ["11", "new followers, May + June"],
         ["9,058", "views in June (+344% vs. May)"],
@@ -105,12 +103,12 @@
       shotAlt: "Countertop Expressions Instagram grid",
       desc: "Countertops and cabinet doors for kitchens and baths, including thermofoil doors made in Alberta. On board since May. Behind-the-scenes shop content turned a quiet account into one of our fastest-growing.",
       stats: [
-        ["18,946", "Instagram views in November (+337%)"],
+        ["25,744", "Instagram views, September to November"],
+        ["+337%", "views growth in November alone"],
         ["+70", "new Instagram followers in November (+43%)"],
-        ["478", "profile visits in November (+490%)"],
-        ["4,840", "views on the top November reel"]
+        ["4,840", "views on the top reel so far"]
       ],
-      note: "November was the breakout month: views more than quadrupled, and the doors-made-by-hand reel alone brought in 35 new followers.",
+      note: "Growth summary: views climbed from 2,462 in September to 18,946 in November, and the doors-made-by-hand reel alone brought in 35 new followers.",
       links: [
         { type: "instagram", href: "https://www.instagram.com/countertop.expressions/", label: "@countertop.expressions" },
         { type: "facebook", href: "https://www.facebook.com/countertopexpressions", label: "Countertop Expressions" }
@@ -139,9 +137,9 @@
       desc: "Chartered Professional Accountant helping small businesses stay on top of tax and books. On board since July. Plain-English tax content that turns followers into clients.",
       stats: [
         ["4 clients", "secured directly through social media in 2 months"],
-        ["8,321", "Instagram views in November"],
-        ["5,469", "accounts reached in November"],
-        ["+16", "net new followers in November"]
+        ["5,469", "accounts reached in a single month"],
+        ["8,321", "Instagram views in that month"],
+        ["97%", "of reach from non-followers, new eyes"]
       ],
       note: "The win that matters: four new accounting clients signed directly through social media within the first two months of management.",
       links: [
