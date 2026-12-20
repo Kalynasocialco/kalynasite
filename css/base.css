@@ -536,3 +536,6 @@ section {
 .wins-dot.active { background: #E9CFD2; transform: scale(1.25); }
 @media (max-width: 560px) { .wins-arrow { width: 40px; height: 40px; } .wins-carousel { gap: 0.55rem; } }
 @media (prefers-reduced-motion: reduce) { .wins-track { transition: none; } }
+
+/* Scattered btw stats */
+.btw-stat { text-align: center; font-style: italic; font-size: 0.98rem; color: var(--ink, #2B2A28); opacity: 0.48; max-width: 62ch; margin: 0 auto; padding: 1.6rem 1.5rem 0.4rem; }
