@@ -538,4 +538,4 @@ section {
 @media (prefers-reduced-motion: reduce) { .wins-track { transition: none; } }
 
 /* Scattered btw stats */
-.btw-stat { text-align: center; font-style: italic; font-size: 0.98rem; color: var(--ink, #2B2A28); opacity: 0.48; max-width: 62ch; margin: 0 auto; padding: 1.6rem 1.5rem 0.4rem; }
+.btw-stat { text-align: center; font-family: var(--font-display, Georgia, serif); font-weight: 700; font-size: clamp(2rem, 4.6vw, 3.6rem); line-height: 1.18; letter-spacing: -0.01em; color: var(--berry-deep, #57091B); opacity: 0.16 !important; max-width: 22ch; margin: 0 auto; padding: clamp(2.6rem, 6vw, 4.5rem) 1.5rem; }
