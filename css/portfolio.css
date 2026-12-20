@@ -234,8 +234,12 @@
 .ad-case-body h3 { margin-top: 0.4rem; }
 .ad-case-body p { color: var(--ink-soft); }
 
+.ad-case-alt .ad-case-media { order: 2; }
+.ad-case-alt .ad-case-body { order: 1; }
+
 @media (max-width: 860px) {
   .ad-case { grid-template-columns: 1fr; }
+  .ad-case-alt .ad-case-media, .ad-case-alt .ad-case-body { order: initial; }
 }
 
 /* ---------- Client grid (social media) ---------- */
