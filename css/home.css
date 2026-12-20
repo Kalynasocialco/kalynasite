@@ -486,3 +486,6 @@
 .reviews-dot.active { background: var(--berry, #9E1B36); transform: scale(1.25); }
 @media (max-width: 560px) { .reviews-arrow { width: 40px; height: 40px; } .reviews-carousel { gap: 0.55rem; } }
 @media (prefers-reduced-motion: reduce) { .reviews-track { transition: none; } }
+
+a.sp-card { display: block; text-decoration: none; cursor: pointer; }
+a.sp-card:focus-visible { outline: 3px solid var(--rose, #C97B86); outline-offset: 3px; }
