@@ -23,12 +23,13 @@
       shotAlt: "Sherwood Flooring Instagram grid",
       desc: "A family-run flooring business in Sherwood Park, on board since May. We leaned into team culture, product education, and client testimonials, and the jump from a near-standing-start account was immediate.",
       stats: [
+        ["$40,000", "job booked off social media in month two"],
         ["+1,950%", "Facebook engagement since May"],
         ["+429%", "Facebook views since May"],
         ["+125%", "Instagram profile visits since May"],
         ["11,425", "Instagram impressions since May"]
       ],
-      note: "Sherwood Flooring has generated real leads directly through their social presence.",
+      note: "The headline win: a $40,000 job booked directly off social media within the second month of management, on top of steady lead flow through their social presence since.",
       links: [
         { type: "instagram", href: "https://www.instagram.com/sherwoodflooring/", label: "@sherwoodflooring" },
         { type: "facebook", href: "https://www.facebook.com/sherwoodflooringcorp/", label: "Sherwood Flooring" }
@@ -46,7 +47,8 @@
         ["+683%", "Facebook impressions since April"],
         ["+677%", "Facebook engagement since April"],
         ["+3,141%", "LinkedIn impressions since April"],
-        ["+15", "net LinkedIn followers since April"]
+        ["+15", "net LinkedIn followers since April"],
+        ["President\u2019s Gold", "Royal LePage award winner, 2026"]
       ],
       note: "Since taking over all three platforms in April, Terri\u2019s presence has grown month after month: Instagram reach broke out +240.7% in the first month, Facebook impressions climbed past 21,000 in June alone, and LinkedIn impressions jumped nearly eightfold out of the gate, all backed by steady, consistent follower growth.",
       links: [
@@ -63,6 +65,9 @@
       shotAlt: "R.A. Mechanical Instagram grid",
       desc: "An HVAC company in Sherwood Park & Edmonton, on board since May. We built their content around real install photos, seasonal maintenance reminders, and behind-the-scenes footage of the team at work.",
       stats: [
+        ["Napoleon", "install photo featured on Napoleon\u2019s website"],
+        ["7,321", "Instagram views in November (+37%)"],
+        ["+73%", "accounts engaging in November"],
         ["2,411", "Instagram reach since May"],
         ["+869%", "Facebook engagement since May"],
         ["+432%", "Facebook views since May"]
@@ -98,9 +103,14 @@
       package: "Instagram + Facebook \u00B7 client since May",
       shot: "images/clients/countertop-expressions.jpg",
       shotAlt: "Countertop Expressions Instagram grid",
-      desc: "Countertops and cabinet doors for kitchens and baths, including thermofoil doors made in Alberta. On board since May.",
-      stats: [],
-      note: "",
+      desc: "Countertops and cabinet doors for kitchens and baths, including thermofoil doors made in Alberta. On board since May. Behind-the-scenes shop content turned a quiet account into one of our fastest-growing.",
+      stats: [
+        ["18,946", "Instagram views in November (+337%)"],
+        ["+70", "new Instagram followers in November (+43%)"],
+        ["478", "profile visits in November (+490%)"],
+        ["4,840", "views on the top November reel"]
+      ],
+      note: "November was the breakout month: views more than quadrupled, and the doors-made-by-hand reel alone brought in 35 new followers.",
       links: [
         { type: "instagram", href: "https://www.instagram.com/countertop.expressions/", label: "@countertop.expressions" },
         { type: "facebook", href: "https://www.facebook.com/countertopexpressions", label: "Countertop Expressions" }
@@ -126,9 +136,14 @@
       package: "Instagram + Facebook \u00B7 client since July",
       shot: "images/clients/braden-tidball.jpg",
       shotAlt: "Braden Tidball Instagram grid",
-      desc: "Chartered Professional Accountant helping small businesses stay on top of tax and books. On board since July.",
-      stats: [],
-      note: "",
+      desc: "Chartered Professional Accountant helping small businesses stay on top of tax and books. On board since July. Plain-English tax content that turns followers into clients.",
+      stats: [
+        ["4 clients", "secured directly through social media in 2 months"],
+        ["8,321", "Instagram views in November"],
+        ["5,469", "accounts reached in November"],
+        ["+16", "net new followers in November"]
+      ],
+      note: "The win that matters: four new accounting clients signed directly through social media within the first two months of management.",
       links: [
         { type: "instagram", href: "https://www.instagram.com/braden.tidball.cpa/", label: "@braden.tidball.cpa" },
         { type: "facebook", href: "https://www.facebook.com/profile.php?id=61590827292019", label: "Braden Tidball, CPA" }
@@ -140,9 +155,11 @@
       package: "Facebook + LinkedIn \u00B7 client since May",
       shot: "images/clients/cossack-earthworks.png",
       shotAlt: "Cossack Earthworks social grid",
-      desc: "Earthworks and excavation \u2014 grading, driveways, and site prep. On board since May.",
-      stats: [],
-      note: "",
+      desc: "Earthworks and excavation: grading, driveways, and site prep. On board since May. Two posts a month, aimed squarely at commercial and industrial work.",
+      stats: [
+        ["$90,000", "job closed directly off social media"]
+      ],
+      note: "Proof that a small, consistent presence pays: a $90,000 job closed directly off social media.",
       links: [
         { type: "facebook", href: "https://www.facebook.com/profile.php?id=61572262630816", label: "Cossack Earthworks" },
         { type: "linkedin", href: "https://www.linkedin.com/company/cossackearthworks", label: "Cossack Earthworks" }
