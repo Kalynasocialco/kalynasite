@@ -9,6 +9,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const note = document.getElementById('formNote');
   if (!form) return;
 
+  // Stamp when the form was shown, for the server-side time trap.
+  const startedAt = form.querySelector('[name="form_started_at"]');
+  if (startedAt) startedAt.value = String(Date.now());
+
   // Pre-select the "What are you interested in?" dropdown from a URL
   // parameter, e.g. contact.html?interest=momentum — used by the package
   // and service buttons on the Services page.
@@ -39,6 +43,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!res.ok) throw new Error('Request failed');
 
       form.reset();
+      if (startedAt) startedAt.value = String(Date.now());
       note.textContent = "Thanks! We've got your message and will be in touch shortly.";
       note.style.color = 'var(--berry)';
     } catch (err) {
